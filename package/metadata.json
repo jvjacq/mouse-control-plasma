@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "jvjacq"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Panel spacer: left-click to minimize the focused window, right-click to close it",
+        "Icon": "input-mouse",
+        "Id": "com.jvjacq.mousecontrol",
+        "License": "GPL-2.0+",
+        "Name": "Mouse Control Spacer",
+        "Version": "1",
+        "Website": "https://github.com/jvjacq/mouse-control-plasma"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
